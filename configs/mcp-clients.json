@@ -1,0 +1,18 @@
+{
+  "claude_desktop_and_cursor": {
+    "mcpServers": {
+      "addressbench": {
+        "url": "https://mcp.addressbench.com/mcp"
+      }
+    }
+  },
+  "vscode_mcp_json": {
+    "servers": {
+      "addressbench": {
+        "type": "http",
+        "url": "https://mcp.addressbench.com/mcp"
+      }
+    }
+  },
+  "well_known_discovery": "https://mcp.addressbench.com/.well-known/mcp.json"
+}

@@ -1,0 +1,8 @@
+﻿fullName,streetLine1,streetLine2,cityEn,regionCode,postalCode,countryCode,phoneNational,phoneE164,phoneInternational,phoneRfc3966,areaCode,isRegulatorReserved,email,birthdayIso,taxFree,seed
+Miriam Mercer,7824 N King St,Suite 622,Wilmington,DE,19801,US,(302) 555-0156,+13025550156,+1 302-555-0156,tel:+1-302-555-0156,302,true,miriam.mercer12@example.net,1976-07-14,true,ab-fixture-de-01
+Colin Keller,6384 SW Morrison St,Suite 700,Portland,OR,97204,US,(503) 555-0106,+15035550106,+1 503-555-0106,tel:+1-503-555-0106,503,true,colin.keller85@example.net,1986-06-22,true,ab-fixture-or-01
+Nathan Donovan,5363 Amherst St,Unit 4,Nashua,NH,"=""03060""",US,(603) 555-0181,+16035550181,+1 603-555-0181,tel:+1-603-555-0181,603,true,nathan.donovan14@specimen.example,1976-04-03,true,ab-fixture-nh-01
+Rachel Bauer,1386 E Broadway,Suite 465,Missoula,MT,59802,US,(406) 555-0157,+14065550157,+1 406-555-0157,tel:+1-406-555-0157,406,true,rachel.bauer51@example.net,1979-06-04,true,ab-fixture-mt-01
+Lydia Ramirez,8566 Franklin St,Unit 31,Juneau,AK,99801,US,(907) 555-0149,+19075550149,+1 907-555-0149,tel:+1-907-555-0149,907,true,lydia.ramirez28@example.com,1982-08-01,true,ab-fixture-ak-01
+Samuel Bauer,5231 Hampshire St,Apt 635,Cambridge,MA,"=""02139""",US,(617) 555-0117,+16175550117,+1 617-555-0117,tel:+1-617-555-0117,617,true,samuel.bauer87@example.com,1983-07-09,false,ab-fixture-ma-zero
+Arthur Caldwell,1656 Main St,Suite 630,Dallas,TX,75201,US,(214) 555-0102,+12145550102,+1 214-555-0102,tel:+1-214-555-0102,214,true,arthur.caldwell30@example.net,1976-03-03,false,ab-fixture-tx-ctrl
